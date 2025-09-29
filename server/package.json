@@ -43,7 +43,7 @@
     "zxcvbn": "^4.4.2"
   },
   "devDependencies": {
-    "chai": "^5.2.1",
+    "chai": "^6.2.0",
     "eslint": "^9.32.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-prettier": "^5.5.3",
